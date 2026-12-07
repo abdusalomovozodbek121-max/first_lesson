@@ -1,0 +1,1 @@
+print("hojakbar")00-
